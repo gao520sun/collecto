@@ -1,15 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": 2,
-  "updatedAt": "2026-12-21T02:13:10Z",
+  "version": 3,
+  "updatedAt": "2026-12-21T03:24:25Z",
   "defaultAction": "allow",
   "ttlHours": 12,
   "contactEmail": "406243283@qq.com",
-  "rules": [
-    {
-      "host": "haokan.baidu.com",
-      "includeSubdomains": true,
-      "scope": ["detect", "download"]
-    }
-  ]
+  "rules": []
 }
