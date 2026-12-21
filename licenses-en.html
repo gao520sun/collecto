@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collecto Open Source Licenses</title>
+  <meta name="description" content="Third-party open source components used by Collecto, with license types and copyright notices, including FFmpeg (LGPL-3.0) source and relinking information.">
+  <link rel="stylesheet" href="legal.css">
+  <link rel="canonical" href="https://gao520sun.github.io/collecto/licenses-en.html">
+  <link rel="alternate" hreflang="zh-Hans" href="licenses.html">
+  <link rel="alternate" hreflang="en" href="licenses-en.html">
+  <style>
+    pre.license-text {
+      margin: 14px 0 18px; padding: 16px 18px; border-radius: 14px;
+      background: rgba(255, 255, 255, .62); border: 1px solid rgba(255, 255, 255, .6);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.4px; line-height: 1.62; color: inherit;
+      white-space: pre-wrap; word-break: break-word; overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index-en.html">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>COLLECTO</span>
+      </a>
+      <nav class="nav" aria-label="Page navigation">
+        <span class="current" aria-current="page">Licenses</span>
+        <a href="privacy-en.html">Privacy</a>
+        <a href="terms-en.html">Terms</a>
+        <a class="lang" href="licenses.html" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div class="layout">
+      <nav class="toc no-print" id="toc" aria-label="Contents">
+        <div class="toc-title">Contents</div>
+        <a href="#s1">1. About this notice</a>
+        <a href="#s2">2. Third-party components</a>
+        <a href="#s3">3. FFmpeg (LGPL-3.0)</a>
+        <a href="#s4">4. License texts</a>
+        <a href="#s5">5. Trademarks</a>
+        <a href="#s6">6. Contact and corrections</a>
+      </nav>
+
+      <article class="doc">
+        <span class="eyebrow">Open Source Licenses</span>
+        <h1>Collecto Open Source Licenses</h1>
+        <p class="meta">
+          <span><i></i>Effective: December 21, 2026</span>
+          <span><i></i>Version: 1.0</span>
+          <span><i></i>Applies to: Collecto for iOS</span>
+        </p>
+
+        <p class="lede">Collecto uses open source software for downloading, playback, transcoding, archive handling and interface behaviour. Copyright in that software belongs to its respective authors. Collecto uses each component under its own license and lists the component, version, license and copyright line here. This page is not an additional agreement that restricts you; it is the notice those licenses require us to provide.</p>
+
+        <h2 id="s1">1. About this notice</h2>
+        <ul>
+          <li>This list covers every third-party open source component distributed with Collecto for iOS (iOS 18 and later). <strong>There is no Android version of Collecto</strong>, so no components are distributed on Android.</li>
+          <li>We do not modify the source code of these components (FFmpeg is also unmodified, see section 3); they are integrated as prebuilt artifacts or unmodified source.</li>
+          <li>The license texts ship with the app and are available on request under section 6.</li>
+        </ul>
+
+        <h2 id="s2">2. Third-party components</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Component</th><th>Version</th><th>License</th><th>Purpose</th><th>Copyright</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Tiercel</td><td>3.3.0</td><td>MIT</td><td>Background download management</td><td>Copyright (c) 2018 176516837@qq.com</td></tr>
+              <tr><td>KTVHTTPCache</td><td>3.0.1</td><td>MIT</td><td>Local cache proxy for progressive playback</td><td>Copyright (c) 2017 Single</td></tr>
+              <tr><td>CocoaAsyncSocket</td><td>7.6.5</td><td>Public Domain (per bundled LICENSE.txt)</td><td>Dependency of KTVHTTPCache</td><td>Bundled LICENSE.txt names no holder and states public domain</td></tr>
+              <tr><td>ZFPlayer</td><td>4.1.3</td><td>MIT</td><td>Player controls and gestures</td><td>Copyright (c) 2018 renzifeng</td></tr>
+              <tr><td>Dragula</td><td>0.0.1 (vendored)</td><td>MIT</td><td>Drag-to-reorder inside boards</td><td>Copyright (c) 2025 Mustafa Yusuf</td></tr>
+              <tr><td>ZIPFoundation</td><td>0.9.21</td><td>MIT</td><td>ZIP packaging for backups</td><td>Copyright (c) 2017-2026 Thomas Zoechling</td></tr>
+              <tr><td>swiftui-pin-pad</td><td>1.0.2 (vendored)</td><td>MIT</td><td>Numeric passcode pad for the app lock</td><td>Copyright (c) 2025 Nuclear Cyborg Corp</td></tr>
+              <tr><td>AriaM3U8Downloader (AriaM3U8LocalServer only)</td><td>vendored</td><td>MIT</td><td>Local server for HLS segments</td><td>Copyright (c) 2019 moxcomic</td></tr>
+              <tr><td>FFmpegKitNext (FFmpeg 9.0.2)</td><td>FFmpeg n9.0.2</td><td>LGPL-3.0</td><td>Audio and video transcoding</td><td>FFmpeg project and its contributors</td></tr>
+              <tr><td>Turndown</td><td>7.2.0</td><td>MIT</td><td>Web page to Markdown conversion</td><td>Copyright (c) 2017 Dom Christie</td></tr>
+              <tr><td>turndown-plugin-gfm</td><td>1.0.2</td><td>MIT</td><td>Table and other GFM rules for Turndown</td><td>Copyright (c) 2017 Dom Christie</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="mini">Dragula, swiftui-pin-pad and AriaM3U8Downloader are vendored as source; their versions follow the commit recorded in the project. Other versions follow the dependency lock files used for the build.</p>
+
+        <h2 id="s3">3. FFmpeg (LGPL-3.0)</h2>
+        <p>Collecto's transcoding is provided by FFmpeg built under LGPL-3.0. To comply with that license we state the following and accept the corresponding obligations:</p>
+        <div class="facts">
+          <div class="fact"><strong>License</strong><span>LGPL-3.0 (GNU Lesser General Public License v3)</span></div>
+          <div class="fact"><strong>Version</strong><span>FFmpeg 9.0.2 (tag n9.0.2)</span></div>
+          <div class="fact"><strong>Modifications</strong><span>None; built from unmodified source</span></div>
+          <div class="fact"><strong>Configuration</strong><span>Built with CONFIG_GPL=0; no GPL components enabled</span></div>
+          <div class="fact"><strong>Linking</strong><span>Statically linked; relinking conditions are therefore offered under LGPL-3.0 section 4(d)</span></div>
+        </div>
+        <h3>Source and build information</h3>
+        <ul>
+          <li>Corresponding source is available from the official FFmpeg repository: <a href="https://ffmpeg.org/download.html" rel="noopener" target="_blank">ffmpeg.org/download.html</a>, corresponding to tag n9.0.2.</li>
+          <li>If you need the exact source snapshot matching our binaries, the configure flags, or build instructions, write to us and we will provide them free of charge within 30 days of the request.</li>
+        </ul>
+        <h3>Relinking</h3>
+        <ul>
+          <li>Because the libraries are statically linked, we provide object files (or an equivalent mechanism) and build instructions that allow relinking, as permitted by LGPL-3.0 section 4(d)(0).</li>
+          <li>Contact us under section 6 with your intended use and we will supply the object files, or the source and build scripts, so you can rebuild a working app with a modified FFmpeg.</li>
+        </ul>
+        <h3>License text</h3>
+        <p>The full LGPL-3.0 text ships with the app's license files and is available at <a href="https://www.gnu.org/licenses/lgpl-3.0.txt" rel="noopener" target="_blank">gnu.org/licenses/lgpl-3.0.txt</a>. A copy of the same text is included in each FFmpeg library directory.</p>
+
+        <h2 id="s4">4. License texts</h2>
+        <h3>MIT License (for components marked MIT above)</h3>
+        <pre class="license-text">Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre>
+        <p class="mini">The copyright line of each MIT component must be retained together with this text; each line is listed in the table above.</p>
+
+        <h3>CocoaAsyncSocket</h3>
+        <p>The bundled LICENSE.txt states that the library is in the public domain and notes that not every jurisdiction recognises that status. We integrate it unmodified.</p>
+
+        <h3>GNU LGPL-3.0</h3>
+        <p>The FFmpeg libraries are used under LGPL-3.0. The full text is at <a href="https://www.gnu.org/licenses/lgpl-3.0.txt" rel="noopener" target="_blank">gnu.org/licenses/lgpl-3.0.txt</a> or available on request under section 6.</p>
+
+        <h2 id="s5">5. Trademarks</h2>
+        <p>Apple, App Store and iOS are trademarks of Apple Inc. Other product, company or component names mentioned here may be trademarks or registered trademarks of their respective owners, used only for identification and description, without implying any affiliation, sponsorship or endorsement.</p>
+
+        <h2 id="s6">6. Contact and corrections</h2>
+        <p>If you are the rights holder of a component listed here and believe the attribution, version or license notice is wrong, or if you need the source, object files or build instructions, please write to:</p>
+        <div class="callout">
+          <strong>Email: <a href="mailto:406243283@qq.com">406243283@qq.com</a></strong>
+          <p>Please name the component and the specific issue. We reply within 30 days and will correct the notice or provide the requested materials.</p>
+        </div>
+        <p class="mini">This page is updated alongside app releases. Last verified: December 21, 2026.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>Last updated: December 21, 2026</span>
+    <span class="spacer"></span>
+    <span class="links"><a href="index-en.html">Home</a> · <a href="privacy-en.html">Privacy</a> · <a href="terms-en.html">Terms</a> · <a href="licenses.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></span>
+  </footer>
+</body>
+</html>
