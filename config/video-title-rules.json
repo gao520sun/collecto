@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "updatedAt": "2026-12-24T00:00:00Z",
+  "defaultAction": "generic",
+  "ttlHours": 12,
+  "rules": [
+    {
+      "type": "title",
+      "selector": "[data-video-title]",
+      "attribute": "data-video-title",
+      "priority": 100
+    },
+    {
+      "type": "title",
+      "selector": "[data-video-title]",
+      "priority": 98
+    },
+    {
+      "type": "title",
+      "selector": "[data-role='video-title'], [data-testid*='video-title' i], [data-testid*='player-title' i]",
+      "priority": 95
+    },
+    {
+      "type": "title",
+      "selector": "[class*='player' i] h1, [class*='video' i] h1, [class*='movie' i] h1",
+      "priority": 92
+    },
+    {
+      "type": "title",
+      "selector": "h1[class*='title' i], h1[class*='player' i], h1[class*='video' i]",
+      "priority": 90
+    },
+    {
+      "type": "title",
+      "selector": "[class*='player-title' i], [class*='video-title' i], [class*='movie-title' i], [class*='content-title' i]",
+      "priority": 88
+    },
+    {
+      "type": "ignore",
+      "selector": "[class*='ad-banner' i], [class*='advert' i], [class*='vip-badge' i], [class*='level-card' i], [class*='level-badge' i]"
+    },
+    {
+      "type": "ignore",
+      "selector": "[class*='operation-bar' i], [class*='player-controls' i]"
+    },
+    {
+      "type": "player",
+      "selector": "[class*='player-shell' i], [class*='player-container' i], [class*='video-player' i], [class*='player-wrapper' i]"
+    },
+    {
+      "type": "episode",
+      "selector": "[class*='episode' i] .active, [class*='episode' i] .selected, [class*='episode' i] [aria-current='true']"
+    },
+    {
+      "type": "season",
+      "selector": "[class*='season' i] .active, [class*='season' i] .selected, [class*='season' i] [aria-selected='true']"
+    },
+    {
+      "type": "source",
+      "selector": "[class*='source' i] .active, [class*='line' i] .active, [class*='route' i] .active"
+    },
+    {
+      "type": "strip",
+      "pattern": "\\s*[-|｜]\\s*[^\\s]{1,12}(?:影视|影院|电影网|视频网|资源网)\\s*$"
+    },
+    {
+      "type": "noise",
+      "pattern": "求关注|点击订阅|正在加载弹幕?|当前等级\\s*\\S+"
+    }
+  ]
+}
